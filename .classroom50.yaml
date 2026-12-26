@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "d3if-49-04"
+assignment: "tugas-besar-pbw2"
+owner:
+  username: "mhdfahrezinast-sudo"
+  id: 233438440
+  accepted_at: "2026-11-06T08:11:47Z"
+source:
+  owner: "d3rpla-pbw2"
+  owner_id: 327923699
+  repo: "pbw2-tubes-template-v1"
+  branch: "main"

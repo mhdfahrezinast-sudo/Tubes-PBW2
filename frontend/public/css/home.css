@@ -1,0 +1,211 @@
+/* Beranda SobatJalan: motif tiket, putih + hijau cerah */
+.hm {
+    background: var(--sj-white);
+    color: var(--sj-ink);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+.hm-wrap { max-width: 1180px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+
+.hm h1, .hm h2, .hm h3, .hm p { margin: 0; }
+
+/* ---------- Hero ---------- */
+.hm-hero {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 56px;
+    align-items: center;
+    padding-top: 72px;
+    padding-bottom: 72px;
+}
+
+.hm-hero h1 {
+    max-width: 18ch;
+    font-size: clamp(2.4rem, 4.8vw, 3.9rem);
+    font-weight: 800;
+    line-height: 1.06;
+    letter-spacing: -0.035em;
+    color: var(--sj-ink);
+}
+
+.hm-hero-text > p { max-width: 48ch; margin-top: 20px; font-size: 18px; line-height: 1.65; color: var(--sj-muted); }
+
+.hm-hero-art { aspect-ratio: 6 / 5; border-radius: 28px; overflow: hidden; }
+.hm-hero-art svg { display: block; width: 100%; height: 100%; }
+
+/* Kolom pencarian berbentuk tiket */
+.hm-search {
+    position: relative;
+    display: flex;
+    max-width: 560px;
+    margin-top: 36px;
+    background: #fff;
+    border: 1px solid var(--sj-line);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 16px 32px -20px rgba(15, 42, 27, 0.35);
+}
+.hm-search:focus-within { border-color: var(--sj-green); box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25); }
+
+.hm-search-main { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; padding: 14px 20px; cursor: text; }
+.hm-search-main span { font-size: 13px; font-weight: 600; color: var(--sj-muted); }
+.hm-search-main input {
+    width: 100%;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font: inherit;
+    font-size: 17px;
+    color: var(--sj-ink);
+}
+.hm-search-main input::placeholder { color: #94a59b; }
+
+.hm-search-stub {
+    position: relative;
+    padding: 0 30px;
+    border: 0;
+    border-left: 2px dashed rgba(5, 46, 22, 0.35);
+    background: var(--sj-green);
+    color: var(--sj-on-green);
+    font: inherit;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+}
+.hm-search-stub:hover { background: var(--sj-green-hover); }
+.hm-search-stub:focus-visible { outline: 3px solid var(--sj-leaf); outline-offset: -3px; }
+.hm-search-stub::before,
+.hm-search-stub::after {
+    content: '';
+    position: absolute;
+    left: -11px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--sj-white);
+}
+.hm-search-stub::before { top: -10px; }
+.hm-search-stub::after { bottom: -10px; }
+
+/* ---------- Seksi ---------- */
+.hm-section { padding-top: 24px; padding-bottom: 80px; }
+
+.hm-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
+.hm-head h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 800; letter-spacing: -0.025em; color: var(--sj-ink); }
+.hm-head a { font-weight: 700; color: var(--sj-leaf); text-decoration: underline; text-underline-offset: 4px; }
+.hm-head a:hover { color: var(--sj-ink); }
+
+/* ---------- Kartu tiket ---------- */
+.hm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 24px; }
+
+.hm-ticket {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid var(--sj-line);
+    border-radius: 16px;
+    color: inherit;
+    text-decoration: none;
+    transition: border-color 0.15s;
+}
+.hm-ticket:hover { border-color: var(--sj-green); }
+.hm-ticket:focus-visible { outline: 3px solid var(--sj-leaf); outline-offset: 3px; }
+
+.hm-ticket-media { aspect-ratio: 4 / 3; background: var(--sj-mint); }
+.hm-ticket-media img,
+.hm-ticket-media svg { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+.hm-ticket-body { flex: 1; padding: 18px 20px 20px; }
+.hm-ticket-cat { display: block; margin-bottom: 6px; font-size: 13px; font-weight: 700; color: var(--sj-leaf); }
+.hm-ticket-body h3 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+.hm-ticket-body p { margin-top: 4px; font-size: 14px; color: var(--sj-muted); }
+
+.hm-ticket-stub {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 20px 16px;
+    border-top: 2px dashed var(--sj-line);
+}
+.hm-ticket-stub::before,
+.hm-ticket-stub::after {
+    content: '';
+    position: absolute;
+    top: -11px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--sj-white);
+    border: 1px solid var(--sj-line);
+}
+.hm-ticket-stub::before { left: -11px; }
+.hm-ticket-stub::after { right: -11px; }
+
+.hm-ticket-price { display: flex; flex-direction: column; font-size: 18px; font-weight: 800; color: var(--sj-ink); }
+.hm-ticket-price small { font-size: 12px; font-weight: 500; color: var(--sj-muted); }
+
+.hm-ticket-cta {
+    padding: 9px 20px;
+    border-radius: 999px;
+    background: var(--sj-green);
+    color: var(--sj-on-green);
+    font-size: 14px;
+    font-weight: 800;
+}
+.hm-ticket:hover .hm-ticket-cta { background: var(--sj-green-hover); }
+
+/* ---------- Kosong ---------- */
+.hm-empty { padding: 48px 24px; text-align: center; border: 2px dashed var(--sj-line); border-radius: 16px; }
+.hm-empty strong { display: block; font-size: 18px; }
+.hm-empty p { margin-top: 6px; color: var(--sj-muted); }
+
+.hm-btn {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 11px 24px;
+    border-radius: 999px;
+    background: var(--sj-green);
+    color: var(--sj-on-green);
+    font-weight: 800;
+    text-decoration: none;
+}
+.hm-btn:hover { background: var(--sj-green-hover); }
+
+/* ---------- Kenapa SobatJalan: satu area hijau cerah ---------- */
+.hm-why { background: var(--sj-green); color: var(--sj-on-green); padding: 80px 0; }
+
+.hm-why-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 64px; align-items: start; }
+
+.hm-why h2 {
+    max-width: 16ch;
+    font-size: clamp(1.8rem, 3.4vw, 2.5rem);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+}
+.hm-why-grid > div > p { max-width: 42ch; margin-top: 18px; font-size: 17px; line-height: 1.65; }
+
+.hm-why-list { margin: 0; padding: 0; list-style: none; }
+.hm-why-list li { padding: 24px 0; border-top: 1px solid rgba(5, 46, 22, 0.25); }
+.hm-why-list li:first-child { padding-top: 0; border-top: 0; }
+.hm-why-list strong { display: block; font-size: 19px; font-weight: 800; }
+.hm-why-list p { margin-top: 6px; line-height: 1.65; }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 860px) {
+    .hm-hero { grid-template-columns: 1fr; gap: 36px; padding-top: 40px; padding-bottom: 48px; }
+    .hm-hero-art { aspect-ratio: 16 / 10; }
+    .hm-section { padding-bottom: 56px; }
+    .hm-why { padding: 56px 0; }
+    .hm-why-grid { grid-template-columns: 1fr; gap: 32px; }
+    .hm-head { flex-direction: column; align-items: flex-start; gap: 8px; }
+}
+
+@media (max-width: 480px) {
+    .hm-search-stub { padding: 0 20px; }
+}

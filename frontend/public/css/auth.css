@@ -1,0 +1,157 @@
+/* Halaman login dan daftar: putih + hijau cerah */
+.au {
+    margin: 0;
+    background: var(--sj-white);
+    color: var(--sj-ink);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+.au h1, .au h2, .au p { margin: 0; }
+
+.au-shell {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+}
+
+/* ---------- Panel kiri ---------- */
+.au-side {
+    display: flex;
+    flex-direction: column;
+    padding: 40px 48px 0;
+    background: var(--sj-green);
+    color: var(--sj-on-green);
+    overflow: hidden;
+}
+
+.au-logo {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: var(--sj-ink);
+    text-decoration: none;
+}
+.au-logo span { color: var(--sj-green); }
+.au-side .au-logo { color: var(--sj-on-green); }
+.au-side .au-logo span { color: var(--sj-on-green); }
+
+.au-side-text { margin-top: 72px; }
+.au-side h2 {
+    max-width: 14ch;
+    font-size: clamp(2rem, 3.4vw, 3rem);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+}
+.au-side-text p { max-width: 38ch; margin-top: 16px; font-size: 18px; line-height: 1.6; }
+
+.au-side svg {
+    display: block;
+    width: calc(100% + 96px);
+    height: auto;
+    margin: auto -48px 0;
+    padding-top: 40px;
+}
+
+/* ---------- Panel kanan ---------- */
+.au-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 24px;
+}
+.au-logo-mobile { display: none; margin-bottom: 28px; }
+.au-card { width: 100%; max-width: 420px; }
+
+.au-card h1 { font-size: clamp(1.9rem, 3.4vw, 2.4rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
+.au-sub { margin-top: 10px; line-height: 1.6; color: var(--sj-muted); }
+
+/* ---------- Form ---------- */
+.au-form { margin-top: 28px; }
+.au-field { margin-bottom: 18px; }
+.au-field label { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 700; }
+
+.au-field input {
+    width: 100%;
+    height: 50px;
+    padding: 0 14px;
+    border: 1px solid var(--sj-line);
+    border-radius: 12px;
+    background: #fff;
+    font: inherit;
+    font-size: 16px;
+    color: var(--sj-ink);
+    box-sizing: border-box;
+}
+.au-field input:focus { outline: 0; border-color: var(--sj-green); box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25); }
+.au-field input.is-invalid { border-color: #dc2626; }
+.au-field input.is-invalid:focus { box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.18); }
+
+.au-pass { position: relative; }
+.au-pass input { padding-right: 112px; }
+.au-eye {
+    position: absolute;
+    top: 50%;
+    right: 8px;
+    transform: translateY(-50%);
+    padding: 8px 10px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--sj-leaf);
+    cursor: pointer;
+}
+.au-eye:hover { background: var(--sj-mint); }
+.au-eye:focus-visible { outline: 2px solid var(--sj-leaf); }
+
+.au-submit {
+    display: block;
+    width: 100%;
+    height: 52px;
+    margin-top: 8px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--sj-green);
+    color: var(--sj-on-green);
+    font: inherit;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+}
+.au-submit:hover { background: var(--sj-green-hover); }
+.au-submit:focus-visible { outline: 3px solid var(--sj-leaf); outline-offset: 3px; }
+
+.au-alert { margin-top: 22px; padding: 12px 14px; border-radius: 10px; font-size: 14px; line-height: 1.5; }
+.au-alert p + p { margin-top: 4px; }
+.au-alert-error { background: #fef2f2; color: #991b1b; }
+.au-alert-success { background: var(--sj-mint-deep); color: #14532d; font-weight: 600; }
+.au-alert + .au-form { margin-top: 20px; }
+
+.au-switch { margin-top: 24px; text-align: center; color: var(--sj-muted); }
+.au-switch a,
+.au-owner a { font-weight: 700; color: var(--sj-leaf); text-decoration: underline; text-underline-offset: 4px; }
+.au-switch a:hover,
+.au-owner a:hover { color: var(--sj-ink); }
+
+.au-owner {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 28px;
+    padding: 16px 18px;
+    border: 1px dashed var(--sj-line);
+    border-radius: 12px;
+    background: var(--sj-mint);
+    font-size: 15px;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 900px) {
+    .au-shell { grid-template-columns: 1fr; }
+    .au-side { display: none; }
+    .au-logo-mobile { display: block; }
+    .au-main { justify-content: flex-start; padding-top: 48px; }
+}

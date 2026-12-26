@@ -1,0 +1,217 @@
+/* Halaman booking: putih + hijau cerah, motif tiket (hanya CSS, tanpa mengubah view) */
+.bk-page {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 24px 80px;
+    color: var(--sj-ink);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+.bk-page.bk-wide { max-width: 1040px; }
+.bk-page h1 { margin: 16px 0 24px; font-size: clamp(1.9rem, 3.6vw, 2.6rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
+.bk-page h2 { margin: 0 0 8px; font-size: 22px; font-weight: 800; letter-spacing: -0.01em; }
+
+.bk-page .detail-back {
+    display: inline-block;
+    font-weight: 700;
+    color: var(--sj-leaf);
+    text-decoration: none;
+}
+.bk-page .detail-back:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* Notifikasi */
+.bk-alert { padding: 11px 14px; margin: 12px 0; border-radius: 10px; font-size: 14px; }
+.bk-alert p { margin: 0; }
+.bk-alert-error { background: #fef2f2; color: #991b1b; }
+.bk-alert-success { background: var(--sj-mint-deep); color: #14532d; font-weight: 600; }
+
+/* Form */
+.bk-field { margin-bottom: 14px; }
+.bk-field label { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 700; }
+.bk-field input,
+.bk-field select {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid var(--sj-line);
+    border-radius: 10px;
+    background: #fff;
+    font: inherit;
+    color: var(--sj-ink);
+    box-sizing: border-box;
+}
+.bk-field input:focus,
+.bk-field select:focus { outline: 0; border-color: var(--sj-green); box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25); }
+.bk-field small { display: block; margin-top: 5px; font-size: 12px; color: var(--sj-muted); }
+
+.bk-check { display: flex; align-items: center; gap: 10px; margin: 6px 0 14px; font-size: 15px; font-weight: 600; cursor: pointer; }
+.bk-check input { width: 18px; height: 18px; accent-color: var(--sj-green); }
+.bk-rental { padding: 16px; margin-bottom: 14px; background: var(--sj-mint); border-radius: 12px; }
+.bk-rental .bk-field:last-child { margin-bottom: 0; }
+
+.bk-total { display: flex; align-items: center; justify-content: space-between; margin: 18px 0 14px; padding-top: 16px; border-top: 1px solid var(--sj-line); }
+.bk-total span { color: var(--sj-muted); }
+.bk-total strong { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; }
+
+/* Tombol utama (menimpa gaya .booking-button lama) */
+.bk-form-card .booking-button,
+.bk-empty .booking-button {
+    display: block;
+    width: 100%;
+    padding: 14px 18px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--sj-green);
+    color: var(--sj-on-green);
+    font: inherit;
+    font-size: 16px;
+    font-weight: 800;
+    text-align: center;
+    text-decoration: none;
+    opacity: 1;
+    cursor: pointer;
+    pointer-events: auto;
+}
+.bk-empty .booking-button { display: inline-block; width: auto; padding: 12px 24px; }
+.bk-form-card .booking-button:hover,
+.bk-empty .booking-button:hover { background: var(--sj-green-hover); }
+.bk-form-card .booking-note { display: block; margin-top: 12px; font-size: 13px; line-height: 1.5; color: var(--sj-muted); text-align: center; }
+
+/* Halaman pemesanan */
+.bk-create { display: grid; grid-template-columns: 1fr 1.1fr; gap: 24px; align-items: start; }
+
+.bk-summary,
+.bk-form-card { background: #fff; border: 1px solid var(--sj-line); border-radius: 20px; padding: 24px; }
+.bk-form-card { box-shadow: 0 22px 44px -28px rgba(15, 42, 27, 0.4); }
+.bk-summary img { display: block; width: 100%; max-height: 220px; object-fit: cover; border-radius: 14px; margin-bottom: 16px; }
+.bk-summary p { margin: 0 0 12px; font-size: 14px; color: var(--sj-muted); }
+
+/* Daftar booking */
+.bk-card {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+    background: #fff;
+    border: 1px solid var(--sj-line);
+    border-radius: 16px;
+    color: inherit;
+    text-decoration: none;
+}
+.bk-card:hover { border-color: var(--sj-green); }
+.bk-card strong { font-size: 18px; }
+.bk-card p { margin: 4px 0 0; font-size: 14px; color: var(--sj-muted); }
+.bk-card-right { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; text-align: right; }
+
+.bk-status { display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; background: #eef2ef; color: #3f4f45; }
+.bk-status-pending { background: #fef3c7; color: #92400e; }
+.bk-status-paid { background: var(--sj-mint-deep); color: #14532d; }
+.bk-status-cancelled,
+.bk-status-expired { background: #fee2e2; color: #991b1b; }
+
+.bk-empty { padding: 48px 24px; text-align: center; border: 2px dashed var(--sj-line); border-radius: 16px; }
+.bk-empty p { margin: 0 0 16px; color: var(--sj-muted); }
+
+/* Tiket (detail booking) */
+.bk-ticket {
+    position: relative;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid var(--sj-line);
+    border-radius: 20px;
+    box-shadow: 0 22px 44px -28px rgba(15, 42, 27, 0.4);
+}
+.bk-ticket-head { position: relative; padding: 24px; border-bottom: 2px dashed var(--sj-line); background: var(--sj-mint); }
+.bk-ticket-head > span:first-child { font-size: 13px; color: var(--sj-muted); }
+.bk-ticket-head h1 { margin: 4px 0 12px; font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: 0.04em; }
+.bk-ticket-head::before,
+.bk-ticket-head::after {
+    content: '';
+    position: absolute;
+    bottom: -11px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--sj-white);
+    border: 1px solid var(--sj-line);
+}
+.bk-ticket-head::before { left: -11px; }
+.bk-ticket-head::after { right: -11px; }
+
+.bk-rows { margin: 0; padding: 8px 24px 20px; }
+.bk-rows > div { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--sj-line); }
+.bk-rows dt { color: var(--sj-muted); }
+.bk-rows dd { margin: 0; font-weight: 700; text-align: right; }
+.bk-rows-total { border-bottom: 0 !important; font-size: 18px; }
+.bk-rows-total dd { font-size: 22px; font-weight: 800; }
+.bk-summary .bk-rows { padding: 0; }
+.bk-note { margin: 0; padding: 14px 24px; background: #fffbeb; color: #92400e; font-size: 14px; }
+
+@media (max-width: 800px) {
+    .bk-create { grid-template-columns: 1fr; }
+    .bk-card { flex-direction: column; }
+    .bk-card-right { align-items: flex-start; text-align: left; }
+}
+
+/* Pembayaran */
+.bk-pay { padding: 20px 24px 24px; border-top: 1px solid var(--sj-line); background: #fff; }
+.bk-pay-btn {
+    display: block;
+    width: 100%;
+    padding: 15px 18px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--sj-green);
+    color: var(--sj-on-green);
+    font: inherit;
+    font-size: 17px;
+    font-weight: 800;
+    cursor: pointer;
+}
+.bk-pay-btn:hover:not(:disabled) { background: var(--sj-green-hover); }
+.bk-pay-btn:focus-visible { outline: 3px solid var(--sj-leaf); outline-offset: 3px; }
+.bk-pay-btn:disabled { opacity: 0.6; cursor: wait; }
+.bk-pay-msg { min-height: 1.3em; margin: 10px 0 0; font-size: 14px; color: var(--sj-muted); text-align: center; }
+.bk-pay small { display: block; margin-top: 6px; font-size: 13px; color: var(--sj-muted); text-align: center; }
+.bk-note-ok { background: var(--sj-mint-deep); color: #14532d; font-weight: 600; }
+
+/* Pembayaran */
+.bk-pay { padding: 20px 24px 24px; border-top: 1px solid var(--sj-line); background: #fff; }
+.bk-pay-btn {
+    display: block;
+    width: 100%;
+    padding: 15px 18px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--sj-green);
+    color: var(--sj-on-green);
+    font: inherit;
+    font-size: 17px;
+    font-weight: 800;
+    cursor: pointer;
+}
+.bk-pay-btn:hover:not(:disabled) { background: var(--sj-green-hover); }
+.bk-pay-btn:disabled { opacity: 0.6; cursor: wait; }
+.bk-pay-btn:focus-visible { outline: 3px solid var(--sj-leaf); outline-offset: 3px; }
+.bk-pay-msg { min-height: 1.2em; margin: 10px 0 0; font-size: 14px; color: var(--sj-muted); text-align: center; }
+.bk-pay small { display: block; margin-top: 6px; font-size: 13px; line-height: 1.5; color: var(--sj-muted); text-align: center; }
+.bk-note-ok { background: var(--sj-mint-deep); color: #14532d; font-weight: 600; }
+
+/* Tombol bayar di detail booking */
+.bk-pay { padding: 4px 24px 24px; }
+.bk-pay-btn {
+    display: block;
+    width: 100%;
+    padding: 15px 18px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--sj-green);
+    color: var(--sj-on-green);
+    font: inherit;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+}
+.bk-pay-btn:hover { background: var(--sj-green-hover); }
+.bk-pay-btn:focus-visible { outline: 3px solid var(--sj-leaf); outline-offset: 3px; }
+.bk-pay-btn:disabled { background: #e7ede9; color: #7b8a81; cursor: wait; }
+.bk-pay-msg { min-height: 1.3em; margin: 10px 0 0; font-size: 14px; color: var(--sj-muted); text-align: center; }
